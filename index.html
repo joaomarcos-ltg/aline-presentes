@@ -339,8 +339,11 @@
   </div>
 
   <script>
-    // Número de WhatsApp padrão (substituir pelo número oficial da Aline assim que ela confirmar)
-    let wppAline = localStorage.getItem('aline_wpp') || '5519999999999';
+    // 1. Cole aqui o WhatsApp da Aline (55 + DDD + número)
+    let wppAline = localStorage.getItem('aline_wpp') || '5519991558553';
+
+    // 2. Cole aqui o link .csv gerado em "Arquivo > Compartilhar > Publicar na Web"
+    const URL_PLANILHA_CSV = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSooQUW_yPKWlvpdnO0tty_d0uQV19ocuVb5uEDEEGR_kS3UmaROJFU0uPRYs1n-fcbPQkptbpueBOr/pub?gid=0&single=true&output=csv';
 
     const produtosIniciais = [
       {
