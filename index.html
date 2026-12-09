@@ -468,10 +468,15 @@
 
     // Painel Admin Simplificado
     function abrirPainelAdmin() {
-      document.getElementById('admin-wpp').value = wppAline;
-      renderListaAdmin();
-      document.getElementById('modal-admin').classList.remove('hidden');
-    }
+  const senha = prompt('Digite a senha de administração da Aline Presentes:');
+  if (senha !== 'Aline2026#') {
+    if (senha !== null) alert('Senha incorreta.');
+    return;
+  }
+  document.getElementById('admin-wpp').value = wppAline;
+  renderListaAdmin();
+  document.getElementById('modal-admin').classList.remove('hidden');
+}
 
     function fecharPainelAdmin() {
       document.getElementById('modal-admin').classList.add('hidden');
@@ -547,7 +552,7 @@
     }
 
     atualizarLinksWpp();
-    renderProdutos();
+    carregarPlanilha();
   </script>
 </body>
 </html>
