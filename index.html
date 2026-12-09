@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aline Presentes | Cestas de Café da Manhã, Kits Personalizados, Bolsas & Carteiras em Limeira-SP</title>
+  <meta name="description" content="Aline Presentes - Presentes inesquecíveis feitos com carinho em Limeira-SP. Cestas de café da manhã, kits presenteáveis sob encomenda, bolsas e carteiras." />
+  <meta property="og:title" content="Aline Presentes | Limeira - SP" />
+  <meta property="og:description" content="Cestas de café da manhã, kits personalizados, bolsas e carteiras. Encomende pelo WhatsApp!" />
+  <meta property="og:type" content="website" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    .font-serif-brand { font-family: 'Playfair Display', serif; }
+    .gold-gradient {
+      background: linear-gradient(135deg, #d4af37 0%, #f3e5ab 50%, #b8860b 100%);
+    }
+    .gold-text {
+      background: linear-gradient(135deg, #b8860b 0%, #d4af37 50%, #996515 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .brand-hero-bg {
+      background: radial-gradient(circle at top right, rgba(217, 70, 239, 0.14), transparent 45%),
+                  radial-gradient(circle at bottom left, rgba(168, 85, 247, 0.16), transparent 50%),
+                  linear-gradient(180deg, #fdf8ff 0%, #faf5ff 55%, #fff5f9 100%);
+    }
+  </style>
+</head>
+<body class="bg-[#fdfaff] text-stone-800 antialiased">
+
+  <!-- Barra Superior Institucional -->
+  <div class="bg-gradient-to-r from-purple-900 via-fuchsia-800 to-pink-700 text-white text-xs py-2 px-4">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-4">
+        <span><i class="fa-solid fa-location-dot mr-1 text-amber-300"></i> Limeira - SP • Entregas e Encomendas Personalizadas</span>
+        <span class="hidden md:inline"><i class="fa-solid fa-sparkles mr-1 text-amber-300"></i> Feito sob medida para encantar quem você ama</span>
+      </div>
+      <div class="flex items-center gap-4 font-semibold">
+        <a href="https://www.instagram.com/alinepresentesoficial" target="_blank" rel="noopener" class="hover:text-amber-200 transition">
+          <i class="fa-brands fa-instagram mr-1"></i> @alinepresentesoficial
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cabeçalho Principal -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-purple-100 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between gap-4">
+      <a href="#" class="flex items-center gap-3">
+        <div class="w-12 h-12 rounded-full p-0.5 gold-gradient shadow-md shrink-0 overflow-hidden bg-amber-50 flex items-center justify-center">
+          <img src="img/logo.webp" alt="Logo Aline Presentes" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" class="w-full h-full object-cover rounded-full" />
+          <div class="hidden w-full h-full rounded-full bg-amber-50 items-center justify-center text-amber-700">
+            <i class="fa-solid fa-gift text-xl"></i>
+          </div>
+        </div>
+        <div>
+          <span class="font-serif-brand block text-xl sm:text-2xl font-bold tracking-tight text-purple-950 leading-none">
+            Aline <span class="gold-text">Presentes</span>
+          </span>
+          <span class="block text-[11px] uppercase tracking-widest text-fuchsia-700 font-semibold mt-0.5">Cestas • Kits • Bolsas & Carteiras</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-stone-600">
+        <a href="#catalogo" class="hover:text-fuchsia-700 transition">Catálogo</a>
+        <a href="#encomenda" class="hover:text-fuchsia-700 transition">Monte seu Presente</a>
+        <a href="#diferenciais" class="hover:text-fuchsia-700 transition">Como Funciona</a>
+        <a href="#contato" class="hover:text-fuchsia-700 transition">Contato</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <button type="button" onclick="abrirPainelAdmin()" class="bg-purple-50 hover:bg-purple-100 text-purple-800 border border-purple-200 text-xs font-bold px-3 py-2.5 rounded-xl transition flex items-center gap-1.5 cursor-pointer" title="Área da Aline para adicionar ou editar fotos e produtos">
+          <i class="fa-solid fa-pen-to-square text-fuchsia-600"></i>
+          <span class="hidden sm:inline">Gerenciar Loja</span>
+        </button>
+
+        <a id="btn-wpp-header" href="#" target="_blank" rel="noopener" class="bg-gradient-to-r from-emerald-600 to-emerald-500 hover:from-emerald-500 hover:to-emerald-400 text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl shadow-md shadow-emerald-900/15 flex items-center gap-2 transition">
+          <i class="fa-brands fa-whatsapp text-base"></i>
+          <span>Encomendar Agora</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="brand-hero-bg relative overflow-hidden border-b border-purple-100 py-14 lg:py-20">
+    <div class="max-w-7xl mx-auto px-4 grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 bg-white border border-fuchsia-200 text-fuchsia-800 text-xs font-bold px-4 py-1.5 rounded-full shadow-sm">
+          <i class="fa-solid fa-heart text-pink-500"></i> CESTAS DE CAFÉ • KITS PRESENTES • BOLSAS & CARTEIRAS
+        </div>
+        <h1 class="font-serif-brand text-4xl sm:text-5xl lg:text-6xl font-extrabold text-purple-950 leading-[1.1] tracking-tight">
+          Transforme momentos especiais em <span class="text-transparent bg-clip-text bg-gradient-to-r from-purple-700 via-fuchsia-600 to-pink-600">lembranças inesquecíveis.</span>
+        </h1>
+        <p class="text-stone-600 text-base sm:text-lg max-w-2xl leading-relaxed">
+          Em <strong>Limeira - SP</strong>, preparamos <strong>cestas de café da manhã</strong>, <strong>kits personalizados</strong> e uma seleção encantadora de <strong>bolsas e carteiras</strong> com acabamento impecável e carinho em cada detalhe.
+        </p>
+        <div class="flex flex-wrap gap-3 pt-2">
+          <a href="#catalogo" class="bg-gradient-to-r from-purple-800 via-fuchsia-700 to-pink-600 hover:opacity-95 text-white font-bold px-7 py-3.5 rounded-xl shadow-lg shadow-fuchsia-900/20 transition flex items-center gap-2">
+            <i class="fa-solid fa-gift"></i> Ver Catálogo Completo
+          </a>
+          <a href="#encomenda" class="bg-white hover:bg-purple-50 text-purple-900 font-bold px-6 py-3.5 rounded-xl border border-purple-200 shadow-sm transition flex items-center gap-2">
+            <i class="fa-solid fa-wand-magic-sparkles text-amber-600"></i> Montar Cesta Sob Encomenda
+          </a>
+        </div>
+      </div>
+
+      <!-- Card Destaque da Marca -->
+      <div class="lg:col-span-5">
+        <div class="bg-white/95 border border-purple-100 rounded-3xl p-7 shadow-xl shadow-purple-900/5 text-center space-y-5 relative">
+          <div class="w-36 h-36 mx-auto rounded-full p-1 gold-gradient shadow-lg overflow-hidden bg-amber-50 flex items-center justify-center">
+            <img src="img/logo.webp" alt="Aline Presentes" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" class="w-full h-full object-cover rounded-full" />
+            <div class="hidden flex-col items-center justify-center text-amber-800">
+              <i class="fa-solid fa-basket-shopping text-4xl mb-1"></i>
+              <span class="font-serif-brand font-bold text-sm">Aline Presentes</span>
+            </div>
+          </div>
+
+          <div>
+            <span class="text-xs uppercase font-bold tracking-widest text-amber-700">Atendimento Personalizado</span>
+            <h2 class="font-serif-brand text-2xl font-bold text-purple-950 mt-1">Aline Presentes</h2>
+            <p class="text-xs text-stone-500 mt-1">Limeira - SP • Encomendas com hora marcada e entrega cuidadosa</p>
+          </div>
+
+          <div class="grid grid-cols-3 gap-2.5 text-xs">
+            <div class="bg-purple-50/70 p-3 rounded-2xl border border-purple-100">
+              <i class="fa-solid fa-mug-hot text-fuchsia-600 text-base mb-1 block"></i>
+              <span class="font-bold text-purple-950">Café da Manhã</span>
+            </div>
+            <div class="bg-pink-50/70 p-3 rounded-2xl border border-pink-100">
+              <i class="fa-solid fa-box-open text-pink-600 text-base mb-1 block"></i>
+              <span class="font-bold text-purple-950">Kits & Mimos</span>
+            </div>
+            <div class="bg-amber-50/80 p-3 rounded-2xl border border-amber-200/70">
+              <i class="fa-solid fa-bag-shopping text-amber-600 text-base mb-1 block"></i>
+              <span class="font-bold text-purple-950">Bolsas & Moda</span>
+            </div>
+          </div>
+
+          <div class="pt-1 flex flex-col sm:flex-row gap-2.5">
+            <a id="btn-wpp-card" href="#" target="_blank" rel="noopener" class="flex-1 bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold py-3 px-4 rounded-xl transition flex items-center justify-center gap-2 shadow-sm">
+              <i class="fa-brands fa-whatsapp text-base"></i> Chamar no WhatsApp
+            </a>
+            <a href="https://www.instagram.com/alinepresentesoficial" target="_blank" rel="noopener" class="flex-1 bg-gradient-to-r from-purple-700 to-pink-600 hover:opacity-95 text-white text-xs font-bold py-3 px-4 rounded-xl transition flex items-center justify-center gap-2 shadow-sm">
+              <i class="fa-brands fa-instagram text-base"></i> Ver Instagram
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Vitrine / Catálogo de Produtos -->
+  <section id="catalogo" class="py-16 max-w-7xl mx-auto px-4">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-widest text-fuchsia-700">Vitrine Online</span>
+        <h2 class="font-serif-brand text-3xl sm:text-4xl font-bold text-purple-950 mt-1">Nossas Opções & Presentes</h2>
+        <p class="text-stone-500 text-sm mt-1">Escolha uma categoria ou clique em qualquer item para encomendar pelo WhatsApp.</p>
+      </div>
+
+      <!-- Busca -->
+      <div class="relative w-full md:w-72">
+        <i class="fa-solid fa-search absolute left-3.5 top-1/2 -translate-y-1/2 text-purple-400 text-sm"></i>
+        <input id="busca-produto" type="text" placeholder="Buscar cesta, kit, bolsa..." class="w-full bg-white border border-purple-200 focus:border-fuchsia-500 rounded-xl pl-10 pr-4 py-2.5 text-sm text-stone-800 outline-none shadow-sm" />
+      </div>
+    </div>
+
+    <!-- Abas de Categorias -->
+    <div class="flex flex-wrap gap-2 mb-8" id="filtros-cat">
+      <button type="button" data-cat="todos" class="cat-btn bg-purple-900 text-white text-xs font-bold px-4 py-2.5 rounded-full shadow-sm transition cursor-pointer">Todos os Itens</button>
+      <button type="button" data-cat="cestas" class="cat-btn bg-white text-stone-600 hover:bg-purple-50 border border-purple-200 text-xs font-bold px-4 py-2.5 rounded-full transition cursor-pointer">Cestas de Café da Manhã</button>
+      <button type="button" data-cat="kits" class="cat-btn bg-white text-stone-600 hover:bg-purple-50 border border-purple-200 text-xs font-bold px-4 py-2.5 rounded-full transition cursor-pointer">Kits & Presentes</button>
+      <button type="button" data-cat="bolsas" class="cat-btn bg-white text-stone-600 hover:bg-purple-50 border border-purple-200 text-xs font-bold px-4 py-2.5 rounded-full transition cursor-pointer">Bolsas & Carteiras</button>
+    </div>
+
+    <!-- Grade de Produtos -->
+    <div id="grid-produtos" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+  </section>
+
+  <!-- Monte seu Presente Sob Encomenda -->
+  <section id="encomenda" class="py-16 bg-gradient-to-b from-purple-50/70 to-pink-50/50 border-y border-purple-100">
+    <div class="max-w-5xl mx-auto px-4">
+      <div class="bg-white border border-purple-100 rounded-3xl p-6 sm:p-10 shadow-xl shadow-purple-900/5 grid lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-5 space-y-4">
+          <span class="inline-block bg-amber-100 text-amber-800 text-xs font-bold px-3 py-1 rounded-full">Sob Encomenda</span>
+          <h3 class="font-serif-brand text-3xl font-bold text-purple-950">Monte seu Presente Personalizado</h3>
+          <p class="text-stone-600 text-sm leading-relaxed">
+            Quer montar uma cesta exclusiva com os itens favoritos de quem vai receber, escolher uma cor especial de laço ou combinar um kit com bolsa/carteira?
+          </p>
+          <ul class="space-y-2 text-xs text-stone-600 pt-1">
+            <li><i class="fa-solid fa-check text-fuchsia-600 mr-2"></i> Cartão com mensagem personalizada incluso</li>
+            <li><i class="fa-solid fa-check text-fuchsia-600 mr-2"></i> Embalagem presenteável de alto padrão</li>
+            <li><i class="fa-solid fa-check text-fuchsia-600 mr-2"></i> Entrega agendada em Limeira-SP</li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-7 space-y-4">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-bold text-purple-950 mb-1">Seu Nome</label>
+              <input id="enc-nome" type="text" placeholder="Ex: Maria Fernanda" class="w-full bg-purple-50/40 border border-purple-200 focus:border-fuchsia-500 rounded-xl px-4 py-3 text-sm outline-none" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-purple-950 mb-1">Ocasião / Data</label>
+              <input id="enc-data" type="text" placeholder="Ex: Aniversário • Sábado 08h" class="w-full bg-purple-50/40 border border-purple-200 focus:border-fuchsia-500 rounded-xl px-4 py-3 text-sm outline-none" />
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-purple-950 mb-1">O que você gostaria de incluir?</label>
+            <select id="enc-tipo" class="w-full bg-purple-50/40 border border-purple-200 focus:border-fuchsia-500 rounded-xl px-4 py-3 text-sm outline-none">
+              <option value="Cesta de Café da Manhã Completa">Cesta de Café da Manhã Completa</option>
+              <option value="Cesta Romântica / Aniversário">Cesta Romântica / Aniversário</option>
+              <option value="Kit Presente Personalizado">Kit Presente Personalizado</option>
+              <option value="Bolsa ou Carteira + Mimo Especial">Bolsa ou Carteira + Mimo Especial</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-purple-950 mb-1">Detalhes, cores preferidas ou mensagem do cartão</label>
+            <textarea id="enc-obs" rows="3" placeholder="Conte os detalhes do presente que você imaginou..." class="w-full bg-purple-50/40 border border-purple-200 focus:border-fuchsia-500 rounded-xl px-4 py-3 text-sm outline-none"></textarea>
+          </div>
+          <button type="button" onclick="enviarEncomendaWhatsApp()" class="w-full bg-gradient-to-r from-purple-800 via-fuchsia-700 to-pink-600 hover:opacity-95 text-white font-bold py-3.5 rounded-xl shadow-lg transition flex items-center justify-center gap-2 cursor-pointer">
+            <i class="fa-brands fa-whatsapp text-lg"></i> Solicitar Orçamento no WhatsApp
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Diferenciais e Instagram -->
+  <section id="diferenciais" class="py-16 max-w-7xl mx-auto px-4">
+    <div id="contato" class="bg-gradient-to-br from-purple-950 via-purple-900 to-fuchsia-900 text-white rounded-3xl p-8 sm:p-12 grid lg:grid-cols-12 gap-8 items-center shadow-2xl">
+      <div class="lg:col-span-7 space-y-4">
+        <span class="text-xs font-bold uppercase tracking-widest text-amber-300">Limeira • São Paulo</span>
+        <h2 class="font-serif-brand text-3xl sm:text-4xl font-bold">Acompanhe as novidades no Instagram</h2>
+        <p class="text-purple-100 text-sm leading-relaxed max-w-xl">
+          Postamos diariamente nossas cestas montadas na hora, lançamentos de kits presenteáveis e a nova coleção de bolsas e carteiras. Siga <strong>@alinepresentesoficial</strong> e fale conosco direto pelo WhatsApp!
+        </p>
+        <div class="pt-3 flex flex-wrap gap-3">
+          <a id="btn-wpp-footer" href="#" target="_blank" rel="noopener" class="bg-emerald-500 hover:bg-emerald-400 text-white font-bold text-sm px-6 py-3.5 rounded-xl transition inline-flex items-center gap-2 shadow-lg">
+            <i class="fa-brands fa-whatsapp text-lg"></i> Falar com a Aline
+          </a>
+          <a href="https://www.instagram.com/alinepresentesoficial" target="_blank" rel="noopener" class="bg-white text-purple-950 hover:bg-purple-50 font-bold text-sm px-6 py-3.5 rounded-xl transition inline-flex items-center gap-2 shadow-lg">
+            <i class="fa-brands fa-instagram text-pink-600 text-lg"></i> @alinepresentesoficial
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 flex justify-center">
+        <div class="bg-white p-5 rounded-3xl shadow-xl text-center max-w-xs w-full">
+          <div class="bg-gradient-to-br from-fuchsia-600 to-purple-800 p-4 rounded-2xl text-white">
+            <i class="fa-brands fa-instagram text-4xl mb-2"></i>
+            <p class="font-bold text-sm tracking-wide">@ALINEPRESENTESOFICIAL</p>
+            <span class="text-[11px] text-pink-100 block mt-1">Aponte a câmera ou clique para seguir</span>
+          </div>
+          <a href="https://www.instagram.com/alinepresentesoficial" target="_blank" rel="noopener" class="mt-3 block text-xs font-bold text-purple-900 hover:text-fuchsia-700">
+            Abrir Perfil Oficial <i class="fa-solid fa-arrow-up-right-from-square ml-1"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="border-t border-purple-100 bg-white py-8 px-4 text-xs text-stone-500">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>
+        <strong class="text-purple-950">Aline Presentes</strong> • Limeira - SP • Cestas, Kits Personalizados, Bolsas & Carteiras
+      </div>
+      <div>
+        Desenvolvido por <a href="https://www.legiaotecnica.com.br" target="_blank" rel="noopener" class="text-purple-800 hover:text-fuchsia-700 font-semibold">Legião Técnica Group</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Gerenciador Fácil da Loja (Para a própria Aline cadastrar/editar produtos e fotos) -->
+  <div id="modal-admin" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4" onclick="if(event.target===this)fecharPainelAdmin()">
+    <div class="bg-white border border-purple-200 rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto p-6 sm:p-8 shadow-2xl space-y-6">
+      <div class="flex items-center justify-between border-b border-purple-100 pb-4">
+        <div>
+          <span class="text-xs font-bold uppercase text-fuchsia-700">Painel Simplificado</span>
+          <h3 class="font-serif-brand text-2xl font-bold text-purple-950">Gerenciar Produtos & Fotos</h3>
+        </div>
+        <button type="button" onclick="fecharPainelAdmin()" class="w-9 h-9 rounded-xl bg-purple-100 hover:bg-purple-200 text-purple-900 flex items-center justify-center cursor-pointer">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <!-- Configuração rápida do WhatsApp da Loja -->
+      <div class="bg-purple-50/70 border border-purple-100 rounded-2xl p-4 flex flex-col sm:flex-row gap-3 items-end">
+        <div class="flex-1 w-full">
+          <label class="block text-xs font-bold text-purple-950 mb-1">WhatsApp da Loja (com DDD, só números)</label>
+          <input id="admin-wpp" type="text" placeholder="Ex: 5519999999999" class="w-full bg-white border border-purple-200 rounded-xl px-3.5 py-2 text-sm outline-none" />
+        </div>
+        <button type="button" onclick="salvarConfigWpp()" class="bg-purple-900 hover:bg-purple-800 text-white text-xs font-bold px-4 py-2.5 rounded-xl cursor-pointer shrink-0">
+          Salvar WhatsApp
+        </button>
+      </div>
+
+      <!-- Adicionar Novo Produto -->
+      <div class="space-y-3 border-t border-purple-100 pt-4">
+        <h4 class="text-sm font-bold text-purple-950">Adicionar Novo Item ao Catálogo</h4>
+        <div class="grid sm:grid-cols-2 gap-3">
+          <input id="novo-titulo" type="text" placeholder="Nome do produto (Ex: Cesta Bom Dia Amor)" class="bg-purple-50/40 border border-purple-200 rounded-xl px-3.5 py-2.5 text-sm outline-none" />
+          <select id="novo-cat" class="bg-purple-50/40 border border-purple-200 rounded-xl px-3.5 py-2.5 text-sm outline-none">
+            <option value="cestas">Cestas de Café da Manhã</option>
+            <option value="kits">Kits & Presentes</option>
+            <option value="bolsas">Bolsas & Carteiras</option>
+          </select>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-3">
+          <input id="novo-preco" type="text" placeholder="Preço (Ex: R$ 149,90 ou Sob consulta)" class="bg-purple-50/40 border border-purple-200 rounded-xl px-3.5 py-2.5 text-sm outline-none" />
+          <input id="novo-destaque" type="text" placeholder="Etiqueta (Ex: Mais Pedida, Novidade)" class="bg-purple-50/40 border border-purple-200 rounded-xl px-3.5 py-2.5 text-sm outline-none" />
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-stone-600 mb-1">Escolher foto do celular ou computador:</label>
+          <input id="novo-foto-file" type="file" accept="image/*" class="w-full text-xs text-stone-600 file:mr-3 file:py-2 file:px-4 file:rounded-xl file:border-0 file:text-xs file:font-bold file:bg-fuchsia-100 file:text-fuchsia-800 hover:file:bg-fuchsia-200" />
+        </div>
+        <textarea id="novo-desc" rows="2" placeholder="Descrição breve do que acompanha o presente..." class="w-full bg-purple-50/40 border border-purple-200 rounded-xl px-3.5 py-2.5 text-sm outline-none"></textarea>
+        <button type="button" onclick="adicionarProduto()" class="w-full bg-gradient-to-r from-purple-800 to-pink-600 text-white text-xs font-bold py-3 rounded-xl shadow cursor-pointer">
+          <i class="fa-solid fa-plus mr-1"></i> Publicar Produto na Vitrine
+        </button>
+      </div>
+
+      <!-- Lista para excluir itens -->
+      <div class="border-t border-purple-100 pt-4">
+        <div class="flex items-center justify-between mb-2">
+          <h4 class="text-sm font-bold text-purple-950">Itens Cadastrados</h4>
+          <button type="button" onclick="restaurarPadrao()" class="text-[11px] text-stone-400 hover:text-red-600 underline cursor-pointer">Restaurar exemplos iniciais</button>
+        </div>
+        <div id="admin-lista-produtos" class="space-y-2 max-h-48 overflow-y-auto"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Número de WhatsApp padrão (substituir pelo número oficial da Aline assim que ela confirmar)
+    let wppAline = localStorage.getItem('aline_wpp') || '5519999999999';
+
+    const produtosIniciais = [
+      {
+        titulo: "Cesta Café da Manhã Encanto Dourado",
+        categoria: "cestas",
+        preco: "Sob encomenda",
+        destaque: "Mais Pedida",
+        desc: "Cesta artesanal decorada com laço dourado, pães frescos, frutas selecionadas, sucos, bolos caseiros, frios e cartão personalizado.",
+        foto: "https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        titulo: "Kit Presente Luxo Lilás & Rosé",
+        categoria: "kits",
+        preco: "Sob encomenda",
+        destaque: "Personalizado",
+        desc: "Caixa presenteável sofisticada com mimos selecionados, chocolates finos, caneca temática e mensagem especial para surpreender.",
+        foto: "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        titulo: "Cesta Romântica & Datas Especiais",
+        categoria: "cestas",
+        preco: "Sob encomenda",
+        destaque: "Especial",
+        desc: "Ideal para aniversários, Dia das Mães, Dia dos Namorados ou agradecimentos especiais em Limeira e região.",
+        foto: "https://images.unsplash.com/photo-1513885535751-8b9238bd345a?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        titulo: "Kit Mimo Corporativo & Lembranças",
+        categoria: "kits",
+        preco: "Sob consulta",
+        destaque: "Sob Medida",
+        desc: "Kits montados de acordo com o seu orçamento e preferência de cores para presentes individuais ou datas comemorativas.",
+        foto: "https://images.unsplash.com/photo-1607344645866-009c320b63e0?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        titulo: "Coleção Bolsas Femininas (Em Breve)",
+        categoria: "bolsas",
+        preco: "Lançamento",
+        destaque: "Novidade",
+        desc: "Bolsas modernas, versáteis e elegantes selecionadas para combinar estilo e praticidade no dia a dia.",
+        foto: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        titulo: "Carteiras & Acessórios Femininos",
+        categoria: "bolsas",
+        preco: "Lançamento",
+        destaque: "Novidade",
+        desc: "Carteiras sofisticadas com ótimo acabamento — opção perfeita para presentear sozinha ou acompanhando nossos kits.",
+        foto: "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=800&q=80"
+      }
+    ];
+
+    let produtos = JSON.parse(localStorage.getItem('aline_produtos')) || produtosIniciais;
+    let categoriaAtiva = 'todos';
+
+    function atualizarLinksWpp() {
+      const msgPadrao = encodeURIComponent("Olá Aline! Vi o catálogo da Aline Presentes e gostaria de fazer uma encomenda.");
+      const url = `https://wa.me/${wppAline}?text=${msgPadrao}`;
+      document.getElementById('btn-wpp-header').href = url;
+      document.getElementById('btn-wpp-card').href = url;
+      document.getElementById('btn-wpp-footer').href = url;
+    }
+
+    function renderProdutos() {
+      const grid = document.getElementById('grid-produtos');
+      const termo = document.getElementById('busca-produto').value.toLowerCase();
+      grid.innerHTML = '';
+
+      produtos.forEach((p, idx) => {
+        if (categoriaAtiva !== 'todos' && p.categoria !== categoriaAtiva) return;
+        if (!`${p.titulo} ${p.desc} ${p.destaque}`.toLowerCase().includes(termo)) return;
+
+        const msgItem = encodeURIComponent(`Olá Aline! Tenho interesse em: *${p.titulo}* (${p.preco}). Poderia me passar mais detalhes?`);
+        const card = document.createElement('div');
+        card.className = "bg-white border border-purple-100 hover:border-fuchsia-300 rounded-3xl overflow-hidden shadow-md hover:shadow-xl transition flex flex-col justify-between group";
+        card.innerHTML = `
+          <div>
+            <div class="relative h-64 bg-purple-50 overflow-hidden">
+              <img src="${p.foto}" alt="${p.titulo}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+              ${p.destaque ? `<span class="absolute top-3 left-3 bg-gradient-to-r from-purple-800 to-pink-600 text-white text-[11px] font-bold px-3 py-1 rounded-full shadow">${p.destaque}</span>` : ''}
+            </div>
+            <div class="p-6">
+              <h3 class="font-serif-brand text-xl font-bold text-purple-950 group-hover:text-fuchsia-700 transition">${p.titulo}</h3>
+              <p class="text-xs text-stone-500 mt-2 leading-relaxed">${p.desc}</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-2 flex items-center justify-between gap-3 border-t border-purple-50">
+            <div>
+              <span class="block text-[10px] uppercase tracking-wider text-stone-400 font-bold">Valor</span>
+              <strong class="text-base font-extrabold text-purple-900">${p.preco}</strong>
+            </div>
+            <a href="https://wa.me/${wppAline}?text=${msgItem}" target="_blank" rel="noopener" class="bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold px-4 py-3 rounded-xl transition flex items-center gap-1.5 shadow-sm">
+              <i class="fa-brands fa-whatsapp text-sm"></i> Encomendar
+            </a>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    document.querySelectorAll('.cat-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.cat-btn').forEach(b => {
+          b.className = "cat-btn bg-white text-stone-600 hover:bg-purple-50 border border-purple-200 text-xs font-bold px-4 py-2.5 rounded-full transition cursor-pointer";
+        });
+        btn.className = "cat-btn bg-purple-900 text-white text-xs font-bold px-4 py-2.5 rounded-full shadow-sm transition cursor-pointer";
+        categoriaAtiva = btn.dataset.cat;
+        renderProdutos();
+      });
+    });
+
+    document.getElementById('busca-produto').addEventListener('input', renderProdutos);
+
+    function enviarEncomendaWhatsApp() {
+      const nome = document.getElementById('enc-nome').value || 'Cliente';
+      const data = document.getElementById('enc-data').value || 'A combinar';
+      const tipo = document.getElementById('enc-tipo').value;
+      const obs = document.getElementById('enc-obs').value || 'Sem observações extras';
+      const msg = encodeURIComponent(`Olá Aline! Sou ${nome} e gostaria de encomendar um presente personalizado:\n• Opção: ${tipo}\n• Ocasião/Data: ${data}\n• Detalhes: ${obs}`);
+      window.open(`https://wa.me/${wppAline}?text=${msg}`, '_blank');
+    }
+
+    // Painel Admin Simplificado
+    function abrirPainelAdmin() {
+      document.getElementById('admin-wpp').value = wppAline;
+      renderListaAdmin();
+      document.getElementById('modal-admin').classList.remove('hidden');
+    }
+
+    function fecharPainelAdmin() {
+      document.getElementById('modal-admin').classList.add('hidden');
+    }
+
+    function salvarConfigWpp() {
+      const val = document.getElementById('admin-wpp').value.replace(/\D/g, '');
+      if (val.length >= 10) {
+        wppAline = val;
+        localStorage.setItem('aline_wpp', val);
+        atualizarLinksWpp();
+        renderProdutos();
+        alert('WhatsApp atualizado com sucesso!');
+      }
+    }
+
+    function adicionarProduto() {
+      const titulo = document.getElementById('novo-titulo').value.trim();
+      const categoria = document.getElementById('novo-cat').value;
+      const preco = document.getElementById('novo-preco').value.trim() || 'Sob encomenda';
+      const destaque = document.getElementById('novo-destaque').value.trim();
+      const desc = document.getElementById('novo-desc').value.trim() || 'Presente personalizado Aline Presentes.';
+      const fileInput = document.getElementById('novo-foto-file');
+
+      if (!titulo) {
+        alert('Informe o nome do produto.');
+        return;
+      }
+
+      const salvarItem = (fotoUrl) => {
+        produtos.unshift({ titulo, categoria, preco, destaque, desc, foto: fotoUrl });
+        localStorage.setItem('aline_produtos', JSON.stringify(produtos));
+        renderProdutos();
+        renderListaAdmin();
+        document.getElementById('novo-titulo').value = '';
+        document.getElementById('novo-preco').value = '';
+        document.getElementById('novo-destaque').value = '';
+        document.getElementById('novo-desc').value = '';
+        fileInput.value = '';
+      };
+
+      if (fileInput.files && fileInput.files[0]) {
+        const reader = new FileReader();
+        reader.onload = (e) => salvarItem(e.target.result);
+        reader.readAsDataURL(fileInput.files[0]);
+      } else {
+        salvarItem("https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=800&q=80");
+      }
+    }
+
+    function removerProduto(idx) {
+      produtos.splice(idx, 1);
+      localStorage.setItem('aline_produtos', JSON.stringify(produtos));
+      renderProdutos();
+      renderListaAdmin();
+    }
+
+    function restaurarPadrao() {
+      produtos = [...produtosIniciais];
+      localStorage.setItem('aline_produtos', JSON.stringify(produtos));
+      renderProdutos();
+      renderListaAdmin();
+    }
+
+    function renderListaAdmin() {
+      const lista = document.getElementById('admin-lista-produtos');
+      lista.innerHTML = produtos.map((p, i) => `
+        <div class="flex items-center justify-between bg-purple-50/50 border border-purple-100 rounded-xl px-3 py-2 text-xs">
+          <span class="font-bold text-purple-950 truncate pr-2">${p.titulo} <span class="text-stone-400 font-normal">(${p.preco})</span></span>
+          <button type="button" onclick="removerProduto(${i})" class="text-red-600 hover:underline font-bold shrink-0 cursor-pointer">Excluir</button>
+        </div>
+      `).join('');
+    }
+
+    atualizarLinksWpp();
+    renderProdutos();
+  </script>
+</body>
+</html>
