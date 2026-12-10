@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    body { font-family: 'Plus Jakarta Sans', sans-serif; top: 0 !important; }
+    body { font-family: 'Plus Jakarta Sans', sans-serif; }
     .font-serif-brand { font-family: 'Playfair Display', serif; }
     .gold-gradient {
       background: linear-gradient(135deg, #d4af37 0%, #f3e5ab 50%, #b8860b 100%);
@@ -29,19 +29,11 @@
                   radial-gradient(circle at bottom left, rgba(168, 85, 247, 0.16), transparent 50%),
                   linear-gradient(180deg, #fdf8ff 0%, #faf5ff 55%, #fff5f9 100%);
     }
-    /* Oculta barra superior nativa do Google Translate */
-    .goog-te-banner-frame.skiptranslate, .goog-te-gadget-icon, #goog-gt-tt, .goog-te-balloon-frame {
-      display: none !important;
-    }
-    .VIpgJd-ZVi9od-ORHb-OEVmcd { display: none !important; }
-  .goog-te-banner-frame.skiptranslate,.goog-te-gadget-icon,#goog-gt-tt,.goog-te-balloon-frame,.VIpgJd-ZVi9od-ORHb-OEVmcd{display:none!important}</style>
+  .goog-te-banner-frame.skiptranslate,.goog-te-gadget-icon,#goog-gt-tt,.goog-te-balloon-frame,.VIpgJd-ZVi9od-ORHb-OEVmcd{display:none!important}body{top:0!important}</style>
 </head>
 <body id="topo" class="bg-[#fdfaff] text-stone-800 antialiased">
 
-  <!-- Elemento oculto do Google Translate -->
-  <div id="google_translate_element" class="hidden"></div>
-
-  <!-- Barra Superior Institucional + Seletor de Idiomas -->
+  <!-- Barra Superior Institucional -->
   <div class="bg-gradient-to-r from-purple-900 via-fuchsia-800 to-pink-700 text-white text-xs py-2 px-4">
     <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
       <div class="flex items-center gap-4">
@@ -51,15 +43,6 @@
       <div class="flex items-center gap-4 font-semibold">
         <a href="https://www.instagram.com/alinepresentesoficial" target="_blank" rel="noopener" class="hover:text-amber-200 transition">
           <i class="fa-brands fa-instagram mr-1"></i> @alinepresentesoficial</a><div class="flex items-center gap-1.5 bg-white/15 px-2.5 py-1 rounded-lg border border-white/20 notranslate"><i class="fa-solid fa-globe text-amber-300 text-[11px]"></i><select id="seletor-idioma" onchange="mudarIdioma(this.value)" class="bg-transparent text-white text-[11px] font-bold outline-none cursor-pointer"><option value="pt" class="text-purple-950">PT</option><option value="en" class="text-purple-950">EN</option><option value="es" class="text-purple-950">ES</option></select></div>
-        <!-- Seletor de Idiomas -->
-        <div class="flex items-center gap-1.5 bg-white/15 px-2.5 py-1 rounded-lg border border-white/20 notranslate">
-          <i class="fa-solid fa-globe text-amber-300 text-[11px]"></i>
-          <select id="seletor-idioma" onchange="mudarIdioma(this.value)" aria-label="Selecionar idioma" class="bg-transparent text-white text-[11px] font-bold outline-none cursor-pointer">
-            <option value="pt" class="text-purple-950">PT</option>
-            <option value="en" class="text-purple-950">EN</option>
-            <option value="es" class="text-purple-950">ES</option>
-          </select>
-        </div>
       </div>
     </div>
   </div>
@@ -67,7 +50,7 @@
   <!-- Cabeçalho Principal -->
   <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-purple-100 shadow-sm">
     <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between gap-4">
-      <a href="#topo" class="flex items-center gap-3">
+      <a href="#" class="flex items-center gap-3">
         <div class="w-12 h-12 rounded-full p-0.5 gold-gradient shadow-md shrink-0 overflow-hidden bg-amber-50 flex items-center justify-center">
           <img src="img/logo.jpeg" alt="Logo Aline Presentes" onerror="if(!this.dataset.tried){this.dataset.tried=1;this.src='img/logo.webp';}else{this.style.display='none';this.nextElementSibling.style.display='flex';}" class="w-full h-full object-cover rounded-full" />
           <div class="hidden w-full h-full rounded-full bg-amber-50 items-center justify-center text-amber-700">
@@ -85,18 +68,11 @@
       <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-stone-600">
         <a href="#catalogo" class="hover:text-fuchsia-700 transition">Catálogo</a>
         <a href="#encomenda" class="hover:text-fuchsia-700 transition">Monte seu Presente</a>
-        <a href="cartao.html" class="hover:text-fuchsia-700 transition flex items-center gap-1.5 text-purple-800">
-          <i class="fa-solid fa-id-card text-amber-600"></i> Cartão Digital
-        </a>
+        <a href="#diferenciais" class="hover:text-fuchsia-700 transition">Como Funciona</a>
         <a href="cartao.html" class="hover:text-fuchsia-700 transition text-purple-800"><i class="fa-solid fa-id-card text-amber-600 mr-1"></i>Cartão Digital</a><a href="#contato" class="hover:text-fuchsia-700 transition">Contato</a>
       </nav>
 
-      <div class="flex items-center gap-2">
-        <a href="cartao.html" class="bg-purple-50 hover:bg-purple-100 text-purple-900 border border-purple-200 text-xs font-bold px-3 py-2.5 rounded-xl transition flex items-center gap-1.5" title="Abrir Cartão Digital Interativo">
-          <i class="fa-solid fa-id-card text-amber-600"></i>
-          <span class="hidden sm:inline">Cartão Digital</span>
-        </a>
-
+      <div class="flex items-center gap-2.5">
         <a id="btn-wpp-header" href="#" target="_blank" rel="noopener" class="bg-gradient-to-r from-emerald-600 to-emerald-500 hover:from-emerald-500 hover:to-emerald-400 text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl shadow-md shadow-emerald-900/15 flex items-center gap-2 transition">
           <i class="fa-brands fa-whatsapp text-base"></i>
           <span>Encomendar Agora</span>
@@ -162,10 +138,10 @@
 
           <div class="pt-1 flex flex-col sm:flex-row gap-2.5">
             <a id="btn-wpp-card" href="#" target="_blank" rel="noopener" class="flex-1 bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold py-3 px-4 rounded-xl transition flex items-center justify-center gap-2 shadow-sm">
-              <i class="fa-brands fa-whatsapp text-base"></i> WhatsApp
+              <i class="fa-brands fa-whatsapp text-base"></i> Chamar no WhatsApp
             </a>
-            <a href="cartao.html" class="flex-1 bg-amber-500 hover:bg-amber-400 text-purple-950 text-xs font-bold py-3 px-4 rounded-xl transition flex items-center justify-center gap-2 shadow-sm">
-              <i class="fa-solid fa-id-card text-base"></i> Cartão Digital
+            <a href="https://www.instagram.com/alinepresentesoficial" target="_blank" rel="noopener" class="flex-1 bg-gradient-to-r from-purple-700 to-pink-600 hover:opacity-95 text-white text-xs font-bold py-3 px-4 rounded-xl transition flex items-center justify-center gap-2 shadow-sm">
+              <i class="fa-brands fa-instagram text-base"></i> Ver Instagram
             </a>
           </div>
         </div>
@@ -244,3 +220,221 @@
           </div>
           <button type="button" onclick="enviarEncomendaWhatsApp()" class="w-full bg-gradient-to-r from-purple-800 via-fuchsia-700 to-pink-600 hover:opacity-95 text-white font-bold py-3.5 rounded-xl shadow-lg transition flex items-center justify-center gap-2 cursor-pointer">
             <i class="fa-brands fa-whatsapp text-lg"></i> Solicitar Orçamento no WhatsApp
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Diferenciais e Instagram -->
+  <section id="diferenciais" class="py-16 max-w-7xl mx-auto px-4">
+    <div id="contato" class="bg-gradient-to-br from-purple-950 via-purple-900 to-fuchsia-900 text-white rounded-3xl p-8 sm:p-12 grid lg:grid-cols-12 gap-8 items-center shadow-2xl">
+      <div class="lg:col-span-7 space-y-4">
+        <span class="text-xs font-bold uppercase tracking-widest text-amber-300">Limeira • São Paulo</span>
+        <h2 class="font-serif-brand text-3xl sm:text-4xl font-bold">Acompanhe as novidades no Instagram</h2>
+        <p class="text-purple-100 text-sm leading-relaxed max-w-xl">
+          Postamos diariamente nossas cestas montadas na hora, lançamentos de kits presenteáveis e a nova coleção de bolsas e carteiras. Siga <strong>@alinepresentesoficial</strong> e fale conosco direto pelo WhatsApp!
+        </p>
+        <div class="pt-3 flex flex-wrap gap-3">
+          <a id="btn-wpp-footer" href="#" target="_blank" rel="noopener" class="bg-emerald-500 hover:bg-emerald-400 text-white font-bold text-sm px-6 py-3.5 rounded-xl transition inline-flex items-center gap-2 shadow-lg">
+            <i class="fa-brands fa-whatsapp text-lg"></i> Falar com a Aline
+          </a>
+          <a href="https://www.instagram.com/alinepresentesoficial" target="_blank" rel="noopener" class="bg-white text-purple-950 hover:bg-purple-50 font-bold text-sm px-6 py-3.5 rounded-xl transition inline-flex items-center gap-2 shadow-lg">
+            <i class="fa-brands fa-instagram text-pink-600 text-lg"></i> @alinepresentesoficial
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 flex justify-center">
+        <div class="bg-white p-5 rounded-3xl shadow-xl text-center max-w-xs w-full">
+          <div class="bg-gradient-to-br from-fuchsia-600 to-purple-800 p-4 rounded-2xl text-white">
+            <img src="img/qrcode-insta.jpeg" alt="QR Code Instagram Aline Presentes" class="w-40 h-40 mx-auto mb-2 rounded-2xl object-cover shadow" />
+            <p class="font-bold text-sm tracking-wide">@ALINEPRESENTESOFICIAL</p>
+            <span class="text-[11px] text-pink-100 block mt-1">Aponte a câmera ou clique para seguir</span>
+          </div>
+          <a href="https://www.instagram.com/alinepresentesoficial" target="_blank" rel="noopener" class="mt-3 block text-xs font-bold text-purple-900 hover:text-fuchsia-700">
+            Abrir Perfil Oficial <i class="fa-solid fa-arrow-up-right-from-square ml-1"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer id="rodape" class="border-t border-purple-100 bg-white py-8 px-4 text-xs text-stone-500">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>
+        <strong class="text-purple-950">Aline Presentes</strong> • Limeira - SP • Cestas, Kits Personalizados, Bolsas & Carteiras
+      </div>
+      <div>
+        Desenvolvido por <a href="https://www.legiaotecnica.com.br" target="_blank" rel="noopener" class="text-purple-800 hover:text-fuchsia-700 font-semibold">Legião Técnica Group</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // WhatsApp oficial da Aline
+    const wppAline = '5519991558553';
+
+    // Planilha publicada na Web (.csv)
+    const URL_PLANILHA_CSV = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSooQUW_yPKWlvpdnO0tty_d0uQV19ocuVb5uEDEEGR_kS3UmaROJFU0uPRYs1n-fcbPQkptbpueBOr/pub?gid=0&single=true&output=csv';
+
+    const produtosFallback = [
+      {
+        titulo: "Cesta Café da Manhã Encanto Dourado",
+        categoria: "cestas",
+        preco: "Sob encomenda",
+        destaque: "Mais Pedida",
+        desc: "Cesta artesanal decorada com laço dourado, pães frescos, frutas selecionadas, sucos, bolos caseiros, frios e cartão personalizado.",
+        foto: "https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        titulo: "Kit Presente Luxo Lilás & Rosé",
+        categoria: "kits",
+        preco: "Sob encomenda",
+        destaque: "Personalizado",
+        desc: "Caixa presenteável sofisticada com mimos selecionados, chocolates finos, caneca temática e mensagem especial para surpreender.",
+        foto: "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=800&q=80"
+      }
+    ];
+
+    let produtos = [...produtosFallback];
+    let categoriaAtiva = 'todos';
+
+    function normalizarFotoUrl(url) {
+      if (!url) return "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=800&q=80";
+      const matchDrive = url.match(/\/d\/([a-zA-Z0-9_-]+)/);
+      if (matchDrive) return `https://drive.google.com/thumbnail?id=${matchDrive[1]}&sz=w1000`;
+      return url.trim();
+    }
+
+    function parseCSV(texto) {
+      const linhas = [];
+      let linha = [], campo = '', emAspas = false;
+      for (let i = 0; i < texto.length; i++) {
+        const c = texto[i], prox = texto[i + 1];
+        if (c === '"' && emAspas && prox === '"') { campo += '"'; i++; }
+        else if (c === '"') { emAspas = !emAspas; }
+        else if (c === ',' && !emAspas) { linha.push(campo); campo = ''; }
+        else if ((c === '\n' || c === '\r') && !emAspas) {
+          if (campo || linha.length) { linha.push(campo); linhas.push(linha); }
+          linha = []; campo = '';
+          if (c === '\r' && prox === '\n') i++;
+        } else { campo += c; }
+      }
+      if (campo || linha.length) { linha.push(campo); linhas.push(linha); }
+      return linhas;
+    }
+
+    async function carregarPlanilha() {
+      try {
+        const resp = await fetch(`${URL_PLANILHA_CSV}&t=${Date.now()}`);
+        const csv = await resp.text();
+        const linhas = parseCSV(csv);
+        if (linhas.length > 1) {
+          const cab = linhas[0].map(h => h.trim().toLowerCase());
+          const itens = linhas.slice(1).map(cols => {
+            const obj = {};
+            cab.forEach((k, i) => obj[k] = (cols[i] || '').trim());
+            return {
+              titulo: obj.titulo || 'Presente Aline Presentes',
+              categoria: ['cestas', 'kits', 'bolsas'].includes(obj.categoria) ? obj.categoria : 'kits',
+              preco: obj.preco || 'Sob encomenda',
+              destaque: obj.destaque || '',
+              desc: obj.desc || '',
+              foto: normalizarFotoUrl(obj.foto)
+            };
+          }).filter(p => p.titulo);
+
+          if (itens.length > 0) produtos = itens;
+        }
+      } catch (e) {
+        console.warn('Usando catálogo padrão:', e);
+      }
+      renderProdutos();
+    }
+
+    function atualizarLinksWpp() {
+      const msgPadrao = encodeURIComponent("Olá Aline! Vi o catálogo da Aline Presentes e gostaria de fazer uma encomenda.");
+      const url = `https://wa.me/${wppAline}?text=${msgPadrao}`;
+      document.getElementById('btn-wpp-header').href = url;
+      document.getElementById('btn-wpp-card').href = url;
+      document.getElementById('btn-wpp-footer').href = url;
+    }
+
+    function renderProdutos() {
+      const grid = document.getElementById('grid-produtos');
+      const termo = document.getElementById('busca-produto').value.toLowerCase();
+      grid.innerHTML = '';
+
+      produtos.forEach((p) => {
+        if (categoriaAtiva !== 'todos' && p.categoria !== categoriaAtiva) return;
+        if (!`${p.titulo} ${p.desc} ${p.destaque}`.toLowerCase().includes(termo)) return;
+
+        const msgItem = encodeURIComponent(`Olá Aline! Tenho interesse em: *${p.titulo}* (${p.preco}). Poderia me passar mais detalhes?`);
+        const card = document.createElement('div');
+        card.className = "bg-white border border-purple-100 hover:border-fuchsia-300 rounded-3xl overflow-hidden shadow-md hover:shadow-xl transition flex flex-col justify-between group";
+        card.innerHTML = `
+          <div>
+            <div class="relative h-64 bg-purple-50 overflow-hidden">
+              <img src="${p.foto}" alt="${p.titulo}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+              ${p.destaque ? `<span class="absolute top-3 left-3 bg-gradient-to-r from-purple-800 to-pink-600 text-white text-[11px] font-bold px-3 py-1 rounded-full shadow">${p.destaque}</span>` : ''}
+            </div>
+            <div class="p-6">
+              <h3 class="font-serif-brand text-xl font-bold text-purple-950 group-hover:text-fuchsia-700 transition">${p.titulo}</h3>
+              <p class="text-xs text-stone-500 mt-2 leading-relaxed">${p.desc}</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-2 flex items-center justify-between gap-3 border-t border-purple-50">
+            <div>
+              <span class="block text-[10px] uppercase tracking-wider text-stone-400 font-bold">Valor</span>
+              <strong class="text-base font-extrabold text-purple-900">${p.preco}</strong>
+            </div>
+            <a href="https://wa.me/${wppAline}?text=${msgItem}" target="_blank" rel="noopener" class="bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold px-4 py-3 rounded-xl transition flex items-center gap-1.5 shadow-sm">
+              <i class="fa-brands fa-whatsapp text-sm"></i> Encomendar
+            </a>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    document.querySelectorAll('.cat-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.cat-btn').forEach(b => {
+          b.className = "cat-btn bg-white text-stone-600 hover:bg-purple-50 border border-purple-200 text-xs font-bold px-4 py-2.5 rounded-full transition cursor-pointer";
+        });
+        btn.className = "cat-btn bg-purple-900 text-white text-xs font-bold px-4 py-2.5 rounded-full shadow-sm transition cursor-pointer";
+        categoriaAtiva = btn.dataset.cat;
+        renderProdutos();
+      });
+    });
+
+    document.getElementById('busca-produto').addEventListener('input', renderProdutos);
+
+    function enviarEncomendaWhatsApp() {
+      const nome = document.getElementById('enc-nome').value || 'Cliente';
+      const data = document.getElementById('enc-data').value || 'A combinar';
+      const tipo = document.getElementById('enc-tipo').value;
+      const obs = document.getElementById('enc-obs').value || 'Sem observações extras';
+      const msg = encodeURIComponent(`Olá Aline! Sou ${nome} e gostaria de encomendar um presente personalizado:\n• Opção: ${tipo}\n• Ocasião/Data: ${data}\n• Detalhes: ${obs}`);
+      window.open(`https://wa.me/${wppAline}?text=${msg}`, '_blank');
+    }
+
+    atualizarLinksWpp();
+    carregarPlanilha();
+  </script>
+
+<div style="position:fixed;bottom:20px;right:20px;z-index:9999" class="flex flex-col gap-2.5 notranslate">
+  <button type="button" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Ir para o Topo" class="w-11 h-11 rounded-full bg-purple-900 hover:bg-purple-800 text-white shadow-xl border-2 border-amber-300/60 flex items-center justify-center cursor-pointer"><i class="fa-solid fa-arrow-up text-sm"></i></button>
+  <button type="button" onclick="window.scrollTo({top:document.body.scrollHeight,behavior:'smooth'})" title="Ir para o Rodapé" class="w-11 h-11 rounded-full bg-fuchsia-700 hover:bg-fuchsia-600 text-white shadow-xl border-2 border-amber-300/60 flex items-center justify-center cursor-pointer"><i class="fa-solid fa-arrow-down text-sm"></i></button>
+</div>
+<div id="google_translate_element" style="position:absolute;left:-9999px;top:-9999px"></div>
+<script>
+function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:"pt",includedLanguages:"pt,en,es",autoDisplay:false},"google_translate_element")}
+function mudarIdioma(l){if(l==="pt"){document.cookie="googtrans=;expires=Thu, 01 Jan 1970 00:00:00 UTC;path=/;";document.cookie="googtrans=;expires=Thu, 01 Jan 1970 00:00:00 UTC;domain=."+location.hostname+";path=/;";location.reload();return}document.cookie="googtrans=/pt/"+l+";path=/;";document.cookie="googtrans=/pt/"+l+";domain=."+location.hostname+";path=/;";var c=document.querySelector(".goog-te-combo");if(c){c.value=l;c.dispatchEvent(new Event("change"))}else{location.reload()}}
+window.addEventListener("DOMContentLoaded",function(){var m=document.cookie.match(/googtrans=\/pt\/(en|es)/);if(m)document.getElementById("seletor-idioma").value=m[1]});
+</script>
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
+</html>
