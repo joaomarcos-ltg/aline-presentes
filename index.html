@@ -177,6 +177,34 @@
     <div id="grid-produtos" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7"></div>
   </section>
 
+  
+  <!-- 2 Banners Vitrines de Destaque -->
+  <section class="max-w-7xl mx-auto px-4 pb-14">
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="bg-gradient-to-r from-purple-900 via-purple-800 to-fuchsia-800 text-white rounded-3xl p-7 shadow-lg flex items-center justify-between gap-4 border border-amber-300/30">
+        <div class="space-y-2">
+          <span class="inline-block bg-amber-400 text-purple-950 text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full">Diferencial Exclusivo</span>
+          <h3 class="font-serif-brand text-2xl font-bold leading-snug">Entrega com Hora Marcada em Limeira</h3>
+          <p class="text-xs text-purple-100 leading-relaxed">Surpreenda logo cedo no café da manhã ou em datas especiais com cartão personalizado incluso.</p>
+        </div>
+        <div class="w-14 h-14 rounded-2xl bg-white/15 flex items-center justify-center shrink-0 text-amber-300 text-2xl">
+          <i class="fa-solid fa-truck-fast"></i>
+        </div>
+      </div>
+
+      <div class="bg-gradient-to-r from-amber-50 via-pink-50 to-purple-50 text-purple-950 rounded-3xl p-7 shadow-md flex items-center justify-between gap-4 border border-purple-200">
+        <div class="space-y-2">
+          <span class="inline-block bg-fuchsia-700 text-white text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full">Eventos & Empresas</span>
+          <h3 class="font-serif-brand text-2xl font-bold leading-snug">Kits Corporativos & Lembranças</h3>
+          <p class="text-xs text-stone-600 leading-relaxed">Condições especiais para homenagens, aniversariantes do mês e datas comemorativas sob medida.</p>
+        </div>
+        <div class="w-14 h-14 rounded-2xl bg-purple-900 text-amber-300 flex items-center justify-center shrink-0 text-2xl">
+          <i class="fa-solid fa-award"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Monte seu Presente Sob Encomenda -->
   <section id="encomenda" class="py-16 bg-gradient-to-b from-purple-50/70 to-pink-50/50 border-y border-purple-100">
     <div class="max-w-5xl mx-auto px-4">
@@ -447,5 +475,57 @@ document.addEventListener("keydown",e=>{
   }
 });
 </script>
+
+  <!-- Banner Flutuante LGPD -->
+  <div id="banner-lgpd" style="position:fixed;bottom:20px;left:20px;z-index:9998;max-width:340px" class="hidden bg-purple-950/95 text-white p-4 rounded-2xl shadow-2xl border border-amber-300/40 backdrop-blur-md text-xs space-y-2.5">
+    <div class="flex items-center gap-2 font-bold text-amber-300">
+      <i class="fa-solid fa-shield-halved"></i>
+      <span>Privacidade & Transparência (LGPD)</span>
+    </div>
+    <p class="text-purple-100 text-[11px] leading-relaxed">Utilizamos apenas recursos essenciais e preferência de idioma para melhorar sua experiência de navegação e atendimento.</p>
+    <div class="flex items-center justify-between gap-2 pt-1">
+      <button type="button" onclick="abrirModalLegal('privacidade')" class="text-amber-300 underline text-[11px] cursor-pointer">Ler Política</button>
+      <button type="button" onclick="aceitarLGPD()" class="bg-amber-400 hover:bg-amber-300 text-purple-950 font-bold px-4 py-1.5 rounded-lg text-[11px] transition cursor-pointer">Prosseguir</button>
+    </div>
+  </div>
+
+  <!-- Modal de Políticas -->
+  <div id="modal-legal" style="position:fixed;inset:0;z-index:10000" class="hidden bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-purple-100 space-y-4">
+      <div class="flex items-center justify-between border-b border-purple-100 pb-3">
+        <h3 id="modal-legal-titulo" class="font-serif-brand text-xl font-bold text-purple-950"></h3>
+        <button type="button" onclick="fecharModalLegal()" class="w-8 h-8 rounded-full bg-purple-50 text-purple-900 hover:bg-purple-100 flex items-center justify-center cursor-pointer"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div id="modal-legal-texto" class="text-xs text-stone-600 space-y-2.5 leading-relaxed"></div>
+      <div class="pt-2 text-right">
+        <button type="button" onclick="fecharModalLegal()" class="bg-purple-900 text-white text-xs font-bold px-5 py-2.5 rounded-xl cursor-pointer">Entendi</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    if (!localStorage.getItem("aline_lgpd_ok")) {
+      document.getElementById("banner-lgpd").classList.remove("hidden");
+    }
+    function aceitarLGPD() {
+      localStorage.setItem("aline_lgpd_ok", "1");
+      document.getElementById("banner-lgpd").classList.add("hidden");
+    }
+    function abrirModalLegal(tipo) {
+      const t = document.getElementById("modal-legal-titulo");
+      const c = document.getElementById("modal-legal-texto");
+      if (tipo === "privacidade") {
+        t.textContent = "Política de Privacidade (LGPD)";
+        c.innerHTML = "<p>A <strong>Aline Presentes</strong> respeita a sua privacidade. Este site não coleta nem armazena dados bancários ou cadastros ocultos.</p><p>As informações preenchidas no formulário de encomenda são enviadas diretamente por você para o nosso WhatsApp oficial para orçamento e entrega em Limeira - SP.</p>";
+      } else {
+        t.textContent = "Termos de Encomenda & Entrega";
+        c.innerHTML = "<p><strong>1. Encomendas Sob Medida:</strong> Todas as cestas e kits são montados artesanalmente conforme disponibilidade e combinação prévia pelo WhatsApp.</p><p><strong>2. Entregas em Limeira - SP:</strong> Os horários e taxas de entrega são confirmados no fechamento do pedido junto com a mensagem personalizada do cartão.</p>";
+      }
+      document.getElementById("modal-legal").classList.remove("hidden");
+    }
+    function fecharModalLegal() {
+      document.getElementById("modal-legal").classList.add("hidden");
+    }
+  </script>
 </body>
 </html>
