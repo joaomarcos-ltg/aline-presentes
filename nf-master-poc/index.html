@@ -5,6 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>NF-Master — Emissão Fiscal Simplificada e Automatizada (PoC)</title>
   <style>
+
+/* Proteção anti-cópia básica */
+    body {
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+    }
+    input, textarea, select, .code-box {
+      -webkit-user-select: text;
+      -moz-user-select: text;
+      -ms-user-select: text;
+      user-select: text;
+    }
+
     :root {
       --primary: #0D47A1;
       --primary-dark: #093275;
@@ -962,6 +977,43 @@ Neto: "Prévia pronta! Responda 1 para confirmar."`
       document.getElementById('kpiMinimo').textContent = `${totalLic * MIN_NFS} NFs`;
       document.getElementById('kpiValor').textContent = totalVal.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
     }
+
+// Proteção anti-cópia básica (client-side)
+    document.addEventListener('contextmenu', function (e) {
+      e.preventDefault();
+      showToast('Ação desabilitada neste protótipo.');
+    });
+
+    document.addEventListener('dragstart', function (e) {
+      e.preventDefault();
+    });
+
+    document.addEventListener('keydown', function (e) {
+      const key = (e.key || '').toLowerCase();
+      const isInput = ['input', 'textarea', 'select'].includes((e.target.tagName || '').toLowerCase());
+
+      // Bloqueia F12
+      if (e.key === 'F12') {
+        e.preventDefault();
+        return false;
+      }
+      // Bloqueia Ctrl+Shift+I / J / C (DevTools)
+      if (e.ctrlKey && e.shiftKey && ['i', 'j', 'c'].includes(key)) {
+        e.preventDefault();
+        return false;
+      }
+      // Bloqueia Ctrl+U (Ver código-fonte) e Ctrl+S (Salvar página)
+      if (e.ctrlKey && ['u', 's'].includes(key)) {
+        e.preventDefault();
+        return false;
+      }
+      // Bloqueia Ctrl+C fora de campos de formulário
+      if (e.ctrlKey && key === 'c' && !isInput) {
+        e.preventDefault();
+        showToast('Cópia desabilitada neste protótipo.');
+        return false;
+      }
+    });
 
     function renderAll() {
       updatePreview();
